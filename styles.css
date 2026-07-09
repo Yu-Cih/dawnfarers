@@ -1,0 +1,81 @@
+@keyframes skyDrawerIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes skyScrimIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes skyFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+}
+
+@keyframes skyPop {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes skyDrift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes skyTwinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+:root {
+  --sky-font: 'LXGW WenKai TC', sans-serif;
+  --sky-text: #3F5464;
+  --sky-surface: #FBFDFF;
+  --sky-border: #C3DCEE;
+}
+
+/* 首頁公會 logo：手機維持原尺寸，桌機放大 */
+.intro-logo {
+  width: 120px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .intro-logo {
+    width: 180px;
+  }
+}
