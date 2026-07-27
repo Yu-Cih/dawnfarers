@@ -23,10 +23,10 @@
     <button onClick="{{ toggleDrawer }}" aria-label="開啟選單" style="width:42px;height:42px;border:1.5px solid #C3DCEE;border-radius:12px;background:#E1EFFB;color:#2F82C4;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:0 0 auto;z-index:1;" style-hover="background:#D6EAF8;">
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="4" width="16" height="2.4" rx="1.2" fill="#2F82C4"/><rect x="2" y="8.8" width="16" height="2.4" rx="1.2" fill="#2F82C4"/><rect x="2" y="13.6" width="16" height="2.4" rx="1.2" fill="#2F82C4"/></svg>
     </button>
-    <img src="./assets/logo.png" alt="晨曦旅人團 logo" style="width:44px;height:44px;object-fit:contain;flex:0 0 auto;z-index:1;">
+    <img src="./assets/logo.png" alt="蔚藍潮汐 logo" style="width:44px;height:44px;object-fit:contain;flex:0 0 auto;z-index:1;">
 
     <div style="display:flex;flex-direction:column;line-height:1.15;z-index:1;">
-      <span style="font-size:21px;font-weight:700;color:#294356;">晨曦旅人團 <span style="font-size:15px;">☁️</span></span>
+      <span style="font-size:21px;font-weight:700;color:#294356;">蔚藍潮汐 <span style="font-size:15px;">☁️</span></span>
       <span style="font-size:12px;color:#86A0B2;letter-spacing:.14em;">✎ 我們的公會手帳 · 咕波♪</span>
     </div>
   </div>
@@ -36,7 +36,7 @@
     <div onClick="{{ closeDrawer }}" style="position:absolute;inset:0;background:rgba(70,120,160,.3);z-index:8;animation:skyScrimIn .18s ease;"></div>
     <nav style="position:absolute;top:0;left:0;bottom:0;width:262px;background:#FBFDFF;z-index:9;box-shadow:6px 0 26px rgba(70,120,160,.18);padding:22px 16px;display:flex;flex-direction:column;gap:6px;border-right:3px solid #C3DCEE;animation:skyDrawerIn .22s cubic-bezier(.22,.9,.3,1);">
       <div style="display:flex;align-items:center;gap:10px;padding:6px 8px 16px;border-bottom:2px dashed #C3DCEE;margin-bottom:8px;">
-        <img src="./assets/logo.png" alt="晨曦旅人團 logo" style="width:36px;height:36px;border-radius:12px;object-fit:contain;background:#E1EFFB;border:1.5px solid #C3DCEE;">
+        <img src="./assets/logo.png" alt="蔚藍潮汐 logo" style="width:36px;height:36px;border-radius:12px;object-fit:contain;background:#E1EFFB;border:1.5px solid #C3DCEE;">
         <span style="font-size:16px;font-weight:700;color:#294356;">目錄</span>
       </div>
       <sc-for list="{{ nav }}" as="item" hint-placeholder-count="4">
@@ -51,7 +51,7 @@
           </button>
         </sc-if>
       </sc-for>
-      <div style="margin-top:auto;padding:12px 10px 2px;font-size:12px;color:#9DB6C6;border-top:2px dashed #C3DCEE;">© {{ curYear }} 晨曦旅人團 ✿ 咕波</div>
+      <div style="margin-top:auto;padding:12px 10px 2px;font-size:12px;color:#9DB6C6;border-top:2px dashed #C3DCEE;">© {{ curYear }} 蔚藍潮汐 ✿ 咕波</div>
     </nav>
   </sc-if>
 
@@ -65,106 +65,134 @@
           <span style="position:absolute;top:14px;right:20px;font-size:22px;animation:skyDrift 6s ease-in-out infinite;">☁️</span>
           <span style="position:absolute;top:54px;right:64px;font-size:15px;animation:skyTwinkle 2.4s ease-in-out infinite;">✨</span>
           <span style="position:absolute;bottom:18px;right:26px;font-size:16px;animation:skyTwinkle 3s ease-in-out infinite;">⭐</span>
-          <img src="./assets/莫古利表情5.png" alt="莫古利" style="position:absolute;bottom:10px;right:64px;width:70px;height:70px;object-fit:contain;opacity:.9;animation:skyFloat 4.5s ease-in-out infinite;pointer-events:none;">
+          <img src="./assets/莫古利表情10.png" alt="莫古利" class="mogli-float" style="position:absolute;bottom:10px;right:64px;width:70px;height:70px;object-fit:contain;opacity:.9;animation:skyFloat 4.5s ease-in-out infinite;pointer-events:none;">
 
           <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);width:130px;height:26px;background:#F3C4CF;opacity:.9;box-shadow:0 2px 6px rgba(70,120,160,.12);"></div>
           <div style="display:flex;gap:26px;align-items:center;flex-wrap:wrap;">
-            <img src="./assets/logo.png" alt="晨曦旅人團 logo" class="intro-logo" style="object-fit:contain;flex:0 0 auto;animation:skyFloat 4s ease-in-out infinite;">
+            <img src="./assets/logo.png" alt="蔚藍潮汐 logo" class="intro-logo" style="object-fit:contain;flex:0 0 auto;animation:skyFloat 4s ease-in-out infinite;">
 
             <div style="flex:1 1 260px;">
               <div style="font-size:13px;letter-spacing:.2em;color:#7FB4DE;margin-bottom:8px;">✦ WELCOME HOME ✦</div>
-              <h1 style="margin:0 0 12px;font-size:31px;font-weight:700;color:#294356;line-height:1.3;border-bottom:2px dashed #C3DCEE;padding-bottom:10px;">歡迎回到晨曦旅人團 ☁️</h1>
-              <p style="margin:0;font-size:16px;line-height:2;color:#567083;">在這疲勞、辛苦的世界總有一顆一顆破碎的心。<br>不管是工作、課業、還是遊戲的瑣事，總會有個瞬間讓你感到精疲力盡。<br>在晨曦你可以用自己的方式選擇如何休息，遠離世俗煩惱、找人傾訴心事，公會就是你在第二世界的避風港。<br>公會只是個名詞，相聚的人在哪，公會就在哪，歡迎加入我們這個暖心的家庭，成為我們的一份子，<br>繼續去治癒每個需要被安撫的心靈。</p>
+              <h1 style="margin:0 0 12px;font-size:31px;font-weight:700;color:#294356;line-height:1.3;border-bottom:2px dashed #C3DCEE;padding-bottom:10px;">歡迎回到蔚藍潮汐 ☁️</h1>
+              <p style="margin:0;font-size:16px;line-height:2;color:#567083;">在這疲勞、辛苦的世界總有一顆一顆破碎的心。<br>不管是工作、課業、還是遊戲的瑣事，總會有個瞬間讓你感到精疲力盡。<br>在汐語你可以用自己的方式選擇如何休息，遠離世俗煩惱、找人傾訴心事，公會就是你在第二世界的避風港。<br>公會只是個名詞，相聚的人在哪，公會就在哪，歡迎加入我們這個暖心的家庭，成為我們的一份子，<br>繼續去治癒每個需要被安撫的心靈。</p>
             </div>
           </div>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:20px;">
-          <div style="position:relative;background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:20px;transform:rotate(-1deg);">
-            <span style="position:absolute;top:-10px;right:-6px;font-size:16px;animation:skyTwinkle 2.8s ease-in-out infinite;">✨</span>
-            <div style="font-size:28px;margin-bottom:6px;">🎂</div>
-            <div style="font-size:15px;font-weight:700;color:#294356;">會員生日紀錄</div>
-            <div style="font-size:13px;color:#86A0B2;margin-top:4px;">十二個月的生日手帳</div>
+
+        <!-- 全員大合照 -->
+        <div style="position:relative;margin-top:22px;background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:26px 26px 30px;box-shadow:0 8px 22px rgba(70,120,160,.1);">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;flex-wrap:wrap;">
+            <span style="font-size:20px;">📷</span>
+            <span style="font-size:19px;font-weight:700;color:#294356;">全員大合照</span>
+            <span style="font-size:13px;color:#86A0B2;">— 某個晚上，大家都在 ☁️</span>
           </div>
-          <div style="position:relative;background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:20px;transform:rotate(1deg);">
-            <span style="position:absolute;top:-10px;right:-6px;font-size:16px;animation:skyTwinkle 3.2s ease-in-out infinite;">⭐</span>
-            <div style="font-size:28px;margin-bottom:6px;">📸</div>
-            <div style="font-size:15px;font-weight:700;color:#294356;">生日派對回憶</div>
-            <div style="font-size:13px;color:#86A0B2;margin-top:4px;">貼滿合照的相簿</div>
+          <div style="position:relative;background:#fff;border:3px solid #4E9BD6;border-radius:12px;padding:12px;box-shadow:0 6px 16px rgba(70,120,160,.16);">
+            <div style="position:absolute;top:-12px;left:34px;width:104px;height:24px;background:#F3C4CF;opacity:.9;transform:rotate(-4deg);box-shadow:0 2px 6px rgba(70,120,160,.12);z-index:2;"></div>
+            <div style="position:absolute;top:-12px;right:34px;width:104px;height:24px;background:#EAD39B;opacity:.9;transform:rotate(3deg);box-shadow:0 2px 6px rgba(70,120,160,.12);z-index:2;"></div>
+            <img src="./assets/合照.jpg" alt="公會全員合照" style="display:block;width:100%;border-radius:6px;">
+            <span style="position:absolute;bottom:20px;right:24px;font-size:22px;animation:skyTwinkle 2.6s ease-in-out infinite;">✨</span>
           </div>
-          <div style="position:relative;background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:20px;transform:rotate(-.5deg);">
-            <span style="position:absolute;top:-10px;right:-6px;font-size:16px;">☁️</span>
-            <div style="font-size:28px;margin-bottom:6px;">🗓️</div>
-            <div style="font-size:15px;font-weight:700;color:#294356;">固定活動</div>
-            <div style="font-size:13px;color:#86A0B2;margin-top:4px;">每週每月的約定</div>
+          <div style="margin-top:14px;text-align:center;font-family:'LXGW WenKai TC',sans-serif;font-size:14px;color:#86A0B2;">✎ 「相聚的人在哪，公會就在哪」</div>
+          <img src="./assets/莫古利表情6.png" alt="莫古利" class="mogli-float" style="position:absolute;bottom:-8px;right:16px;width:56px;height:56px;object-fit:contain;animation:skyFloat 4.4s ease-in-out infinite;pointer-events:none;">
+        </div>
+
+        <!-- 公會代表人物 -->
+        <div style="margin-top:26px;">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap;">
+            <span style="font-size:20px;">✿</span>
+            <span style="font-size:19px;font-weight:700;color:#294356;">公會代表人物</span>
+            <img src="./assets/莫古利表情11.png" alt="莫古利" style="width:30px;height:30px;object-fit:contain;">
+          </div>
+          <div style="font-size:13px;color:#86A0B2;margin-bottom:20px;">把大家聚在一起的幾位夥伴 ♪</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;padding:6px 4px;">
+            <sc-for list="{{ reps }}" as="r" hint-placeholder-count="3">
+              <div style="position:relative;background:#fff;border:1px solid #C3DCEE;border-radius:6px;padding:10px 10px 16px;box-shadow:0 7px 18px rgba(70,120,160,.15);transform:rotate({{ r.rotate }});">
+                <div style="position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-2deg);width:82px;height:22px;background:#EAD39B;opacity:.92;box-shadow:0 2px 6px rgba(70,120,160,.12);z-index:2;"></div>
+                <div style="position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:#EAF3FB;">
+                  <sc-if value="{{ r.hasImg }}" hint-placeholder-val="{{ false }}">
+                    <img src="{{ r.img }}" alt="{{ r.name }}" style="display:block;width:100%;height:100%;object-fit:cover;object-position:top center;">
+                  </sc-if>
+                  <sc-if value="{{ r.noImg }}" hint-placeholder-val="{{ true }}">
+                    <div style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background-image:repeating-linear-gradient(45deg,#E9F3FB 0,#E9F3FB 12px,#D6E8F4 12px,#D6E8F4 24px);">
+                      <span style="font-size:32px;opacity:.65;">🖼️</span>
+                      <span style="font-family:monospace;font-size:12px;color:#86A0B2;background:rgba(255,255,255,.82);padding:3px 9px;border-radius:5px;">立繪待補</span>
+                    </div>
+                  </sc-if>
+                </div>
+                <div style="text-align:center;margin-top:13px;">
+                  <div style="display:inline-flex;align-items:center;gap:7px;">
+                    <span style="font-size:18px;font-weight:700;color:#294356;">{{ r.name }}</span>
+                    <span style="font-size:11px;font-weight:700;color:#2F82C4;background:#E3F1FC;border:1px solid #ABD1EE;border-radius:20px;padding:2px 10px;">{{ r.role }}</span>
+                  </div>
+                  <div style="font-size:13px;color:#567083;line-height:1.75;margin-top:8px;padding:0 8px;text-wrap:pretty;">{{ r.intro }}</div>
+                </div>
+              </div>
+            </sc-for>
           </div>
         </div>
+
       </div>
     </sc-if>
 
     <!-- 會員生日紀錄 -->
     <sc-if value="{{ isBirthday }}" hint-placeholder-val="{{ false }}">
       <div style="max-width:960px;margin:0 auto;animation:skyPop .3s ease;">
-        <div style="position:relative;background:#E3F1FC;border:1.5px solid #ABD1EE;border-radius:14px;padding:22px 26px;margin-top:8px;margin-bottom:26px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
-          <span style="position:absolute;top:8px;right:16px;font-size:20px;">🎈</span>
-          <span style="position:absolute;bottom:8px;right:110px;font-size:15px;">🎈</span>
-          <span style="position:absolute;top:14px;right:70px;font-size:13px;animation:skyTwinkle 2.5s ease-in-out infinite;">✨</span>
-          <img src="./assets/莫古利表情2.png" alt="莫古利" style="position:absolute;right:16px;bottom:8px;width:52px;height:52px;object-fit:contain;opacity:.92;animation:skyFloat 4s ease-in-out infinite;pointer-events:none;">
-          <div style="position:absolute;top:-13px;left:24px;transform:rotate(-4deg);background:#EAD39B;font-size:12px;font-weight:700;color:#7A5A20;padding:4px 14px;box-shadow:0 2px 5px rgba(70,120,160,.12);z-index:2;">本月壽星 ✿</div>
-          <div style="flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;z-index:1;">
-            <span style="font-size:30px;">🎉</span>
-            <span style="font-size:13px;color:#2F82C4;font-weight:700;">{{ curMonthLabel }}</span>
-          </div>
-          <div style="flex:1 1 240px;display:flex;flex-wrap:wrap;gap:10px;z-index:1;">
-            <sc-if value="{{ hasCurPeople }}" hint-placeholder-val="{{ true }}">
-              <sc-for list="{{ curPeople }}" as="p" hint-placeholder-count="2">
-                <div style="background:#FBFDFF;border:1.5px solid #ABD1EE;border-radius:12px;padding:10px 16px;display:flex;align-items:center;gap:10px;">
-                  <span style="font-size:16px;">🌟</span>
-                  <span style="font-size:17px;font-weight:700;color:#294356;">{{ p.name }}</span>
-                  <span style="font-size:13px;color:#6E93A8;">{{ p.dateLabel }}</span>
-                </div>
-              </sc-for>
-            </sc-if>
-            <sc-if value="{{ noCurPeople }}" hint-placeholder-val="{{ false }}">
-              <span style="font-size:15px;color:#86A0B2;">這個月沒有壽星,一起期待下個月吧 ♪</span>
-            </sc-if>
-          </div>
-        </div>
-
-        <div style="font-size:14px;color:#86A0B2;margin-bottom:14px;">依月份排列,同月依日期由小到大 · 當月頁籤會放大 ☁️</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;">
+        <h2 style="margin:0 0 6px;font-size:24px;font-weight:700;color:#294356;display:flex;align-items:center;gap:8px;">🎂 會員生日紀錄<img src="./assets/莫古利表情2.png" alt="莫古利" style="width:36px;height:36px;object-fit:contain;"></h2>
+        <div style="font-size:14px;color:#86A0B2;margin-bottom:18px;">由本月開始排序 · 只顯示月份 ☁️</div>
+        <div style="max-width:640px;margin:0 auto;position:relative;padding-left:34px;padding-top:8px;">
+          <div style="position:absolute;left:13px;top:4px;bottom:4px;width:2px;background:repeating-linear-gradient(to bottom,#ABD1EE 0,#ABD1EE 6px,transparent 6px,transparent 11px);"></div>
           <sc-for list="{{ months }}" as="mo" hint-placeholder-count="12">
             <sc-if value="{{ mo.isCurrent }}" hint-placeholder-val="{{ false }}">
-              <div style="grid-column:span 2;position:relative;background:#FBFDFF;border:2px solid #4E9BD6;border-radius:14px;padding:22px 20px;box-shadow:0 10px 24px rgba(70,120,160,.16);transform:rotate(-.5deg);">
-                <div style="position:absolute;top:-12px;right:18px;transform:rotate(4deg);background:#4E9BD6;color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:8px;">本月 ✨</div>
-                <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:14px;border-bottom:2px dashed #C3DCEE;padding-bottom:8px;">
-                  <span style="font-size:24px;font-weight:700;color:#2F82C4;">{{ mo.label }}</span>
-                  <span style="font-size:13px;color:#6E93A8;">{{ mo.countLabel }}</span>
-                </div>
-                <sc-for list="{{ mo.people }}" as="p" hint-placeholder-count="2">
-                  <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;background:#E3F1FC;border-radius:10px;margin-bottom:8px;">
-                    <span style="font-size:16px;font-weight:700;color:#294356;">🎂 {{ p.name }}</span>
-                    <span style="font-size:14px;color:#2F82C4;font-weight:700;">{{ p.dateLabel }}</span>
+              <div style="position:relative;margin-bottom:18px;">
+                <span style="position:absolute;left:-34px;top:16px;width:18px;height:18px;border-radius:50%;background:#4E9BD6;box-shadow:0 0 0 3px #F3F9FD,0 0 0 5px #4E9BD6;"></span>
+                <div style="background:#F3F9FD;border:2px solid #4E9BD6;border-radius:14px;padding:14px 18px;box-shadow:0 4px 12px rgba(70,120,160,.1);">
+                  <div style="display:flex;align-items:center;gap:8px;margin-bottom:9px;">
+                    <span style="font-size:17px;font-weight:700;color:#2F82C4;">{{ mo.label }}</span>
+                    <span style="font-size:12px;color:#6E93A8;">{{ mo.countLabel }}</span>
+                    <span style="margin-left:auto;background:#4E9BD6;color:#fff;font-size:11px;font-weight:700;padding:2px 10px;border-radius:8px;">本月 ✨</span>
                   </div>
-                </sc-for>
+                  <sc-if value="{{ mo.hasPeople }}" hint-placeholder-val="{{ true }}">
+                    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:12px 8px;">
+                      <sc-for list="{{ mo.people }}" as="p" hint-placeholder-count="1">
+                        <div style="display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;">
+                          <span style="width:40px;height:40px;border-radius:50%;background:#FBFDFF;border:2px solid #ABD1EE;display:flex;align-items:center;justify-content:center;flex:0 0 auto;overflow:hidden;">
+                            <img src="{{ p.avatarImg }}" alt="{{ p.name }}" style="width:100%;height:100%;object-fit:cover;">
+                          </span>
+                          <span style="font-size:13px;font-weight:700;color:#294356;line-height:1.2;">{{ p.name }}</span>
+                        </div>
+                      </sc-for>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ mo.empty }}" hint-placeholder-val="{{ false }}">
+                    <div style="font-size:13px;color:#9FB9C9;">— 尚無壽星 —</div>
+                  </sc-if>
+                </div>
               </div>
             </sc-if>
             <sc-if value="{{ mo.notCurrent }}" hint-placeholder-val="{{ true }}">
-              <div style="background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:16px;box-shadow:0 3px 10px rgba(70,120,160,.05);">
-                <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:10px;border-bottom:1px dashed #C3DCEE;padding-bottom:7px;">
-                  <span style="font-size:17px;font-weight:700;color:#567083;">{{ mo.label }}</span>
-                  <span style="font-size:12px;color:#9DB6C6;">{{ mo.countLabel }}</span>
-                </div>
-                <sc-if value="{{ mo.hasPeople }}" hint-placeholder-val="{{ true }}">
-                  <sc-for list="{{ mo.people }}" as="p" hint-placeholder-count="1">
-                    <div style="display:flex;align-items:center;justify-content:space-between;padding:6px 10px;margin-bottom:5px;">
-                      <span style="font-size:14px;color:#294356;">· {{ p.name }}</span>
-                      <span style="font-size:13px;color:#6E93A8;">{{ p.dateLabel }}</span>
+              <div style="position:relative;margin-bottom:18px;">
+                <span style="position:absolute;left:-31px;top:17px;width:14px;height:14px;border-radius:50%;background:#FBFDFF;border:2px solid #C3DCEE;"></span>
+                <div style="background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;padding:14px 18px;box-shadow:0 3px 10px rgba(70,120,160,.05);">
+                  <div style="display:flex;align-items:center;gap:8px;margin-bottom:9px;">
+                    <span style="font-size:16px;font-weight:700;color:#567083;">{{ mo.label }}</span>
+                    <span style="font-size:12px;color:#9DB6C6;">{{ mo.countLabel }}</span>
+                  </div>
+                  <sc-if value="{{ mo.hasPeople }}" hint-placeholder-val="{{ true }}">
+                    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:12px 8px;">
+                      <sc-for list="{{ mo.people }}" as="p" hint-placeholder-count="1">
+                        <div style="display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;">
+                          <span style="width:40px;height:40px;border-radius:50%;background:#F1F8FD;border:1.5px solid #D0E4F3;display:flex;align-items:center;justify-content:center;flex:0 0 auto;overflow:hidden;">
+                            <img src="{{ p.avatarImg }}" alt="{{ p.name }}" style="width:100%;height:100%;object-fit:cover;">
+                          </span>
+                          <span style="font-size:13px;color:#294356;line-height:1.2;">{{ p.name }}</span>
+                        </div>
+                      </sc-for>
                     </div>
-                  </sc-for>
-                </sc-if>
-                <sc-if value="{{ mo.empty }}" hint-placeholder-val="{{ false }}">
-                  <div style="font-size:13px;color:#9FB9C9;padding:4px 2px;">— 尚無壽星 —</div>
-                </sc-if>
+                  </sc-if>
+                  <sc-if value="{{ mo.empty }}" hint-placeholder-val="{{ false }}">
+                    <div style="font-size:13px;color:#9FB9C9;">— 尚無壽星 —</div>
+                  </sc-if>
+                </div>
               </div>
             </sc-if>
           </sc-for>
@@ -175,14 +203,14 @@
     <!-- 生日派對回憶 (list) -->
     <sc-if value="{{ isMemories }}" hint-placeholder-val="{{ false }}">
       <div style="max-width:880px;margin:0 auto;animation:skyPop .3s ease;">
-        <h2 style="margin:0 0 6px;font-size:24px;font-weight:700;color:#294356;display:flex;align-items:center;gap:8px;">📸 生日派對回憶<img src="./assets/莫古利表情7.png" alt="莫古利" style="width:36px;height:36px;object-fit:contain;"></h2>
+        <h2 style="margin:0 0 6px;font-size:24px;font-weight:700;color:#294356;display:flex;align-items:center;gap:8px;">📸 生日派對回憶<img src="./assets/莫古利表情20.png" alt="莫古利" style="width:36px;height:36px;object-fit:contain;"></h2>
         <div style="font-size:14px;color:#86A0B2;margin-bottom:18px;">依日期由新到舊 · 點一列翻看那天的照片 ☁️</div>
         <div style="background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;overflow:hidden;">
-          <div style="display:grid;grid-template-columns:130px 1fr 90px;gap:10px;padding:14px 20px;background:#E3F1FC;font-size:13px;font-weight:700;color:#2F82C4;border-bottom:2px dashed #C3DCEE;">
+          <div style="display:grid;grid-template-columns:88px 1fr 48px;gap:10px;padding:14px 20px;background:#E3F1FC;font-size:13px;font-weight:700;color:#2F82C4;border-bottom:2px dashed #C3DCEE;">
             <span>活動日期</span><span>參加壽星</span><span style="text-align:right;">照片</span>
           </div>
           <sc-for list="{{ pageRows }}" as="row" hint-placeholder-count="10">
-            <button onClick="{{ row.open }}" style="display:grid;grid-template-columns:130px 1fr 90px;gap:10px;align-items:center;width:100%;text-align:left;border:none;border-top:1px dashed #D0E4F3;background:transparent;cursor:pointer;padding:15px 20px;font-family:inherit;" style-hover="background:#F1F8FD;">
+            <button onClick="{{ row.open }}" style="display:grid;grid-template-columns:88px 1fr 48px;gap:10px;align-items:center;width:100%;text-align:left;border:none;border-top:1px dashed #D0E4F3;background:transparent;cursor:pointer;padding:15px 20px;font-family:inherit;" style-hover="background:#F1F8FD;">
               <span style="font-size:14px;color:#567083;">{{ row.date }}</span>
               <span style="font-size:16px;font-weight:700;color:#294356;">🎂 {{ row.title }}<span style="font-size:13px;font-weight:400;color:#86A0B2;"> · {{ row.starsLabel }}</span></span>
               <span style="text-align:right;font-size:13px;color:#2F82C4;font-weight:700;">{{ row.photosLabel }}</span>
@@ -217,7 +245,7 @@
               </div>
             </sc-for>
           </div>
-          <div style="font-size:13px;color:#9DB6C6;margin-top:18px;">最多 5 張照片 · 之後可貼上真實合照 ✨</div>
+          <div style="font-size:13px;color:#9DB6C6;margin-top:18px;">最多 5 張照片 ✨</div>
         </div>
       </div>
     </sc-if>
@@ -225,7 +253,7 @@
     <!-- 固定活動 -->
     <sc-if value="{{ isEvents }}" hint-placeholder-val="{{ false }}">
       <div style="max-width:920px;margin:0 auto;animation:skyPop .3s ease;">
-        <h2 style="margin:0 0 6px;font-size:24px;font-weight:700;color:#294356;display:flex;align-items:center;gap:8px;">🗓️ 固定活動<img src="./assets/莫古利表情13.png" alt="莫古利" style="width:36px;height:36px;object-fit:contain;"></h2>
+        <h2 style="margin:0 0 6px;font-size:24px;font-weight:700;color:#294356;display:flex;align-items:center;gap:8px;">🗓️ 固定活動<img src="./assets/莫古利表情19.png" alt="莫古利" style="width:36px;height:36px;object-fit:contain;"></h2>
         <div style="font-size:14px;color:#86A0B2;margin-bottom:18px;">公會的固定約定,一頁列出所有活動 ☁️</div>
         <div style="background:#FBFDFF;border:1.5px solid #C3DCEE;border-radius:14px;overflow:hidden;">
           <div style="display:grid;grid-template-columns:1.1fr 1.1fr .9fr 1.6fr;gap:10px;padding:14px 20px;background:#E3F1FC;font-size:13px;font-weight:700;color:#2F82C4;border-bottom:2px dashed #C3DCEE;">
@@ -253,31 +281,23 @@ class Component extends DCLogic {
   data() {
     return {
       members: [
-        {name:'小龍女',m:1,d:7},{name:'大鵝',m:1,d:11},{name:'胡桃',m:1,d:18},{name:'丞相',m:1,d:23},
+        {name:'無色',m:1,d:1},{name:'小龍女',m:1,d:7},{name:'大鵝',m:1,d:11},{name:'胡桃',m:1,d:18},{name:'丞相',m:1,d:23},
         {name:'UB',m:2,d:7},
         {name:'橙子',m:3,d:7},
         {name:'大砲',m:5,d:21},{name:'小蛆',m:5,d:29},
         {name:'咪咪',m:6,d:11},{name:'酥酥',m:6,d:15},{name:'小炮',m:6,d:18},{name:'阿塵',m:6,d:28},
         {name:'披薩',m:7,d:3},{name:'胡子',m:7,d:6},
         {name:'芽',m:8,d:23},
-        {name:'凱特',m:9,d:28},
+        {name:'咖咪',m:9,d:5},{name:'凱特',m:9,d:28},
         {name:'可樂',m:10,d:6},
         {name:'千尋',m:11,d:2},{name:'黎媽',m:11,d:13},{name:'娃娃',m:11,d:17},{name:'77',m:11,d:27},
         {name:'伊伊',m:12,d:4},{name:'空貓',m:12,d:15},{name:'樣樣',m:12,d:19},{name:'小安靜',m:12,d:26}
       ],
       memories: [
-        {id:'m1',date:'2026-06-21',title:'星野生日會',stars:['星野'],photos:5},
-        {id:'m2',date:'2026-05-09',title:'楓の生日',stars:['楓'],photos:3},
-        {id:'m3',date:'2026-03-14',title:'小雨春日祭',stars:['小雨'],photos:4},
-        {id:'m4',date:'2026-02-18',title:'米可&露娜雙人趴',stars:['米可','露娜'],photos:5},
-        {id:'m5',date:'2026-01-22',title:'阿光新年壽',stars:['阿光'],photos:2},
-        {id:'m6',date:'2025-12-24',title:'冬子聖誕生日',stars:['冬子'],photos:5},
-        {id:'m7',date:'2025-11-11',title:'藍の生日',stars:['藍'],photos:3},
-        {id:'m8',date:'2025-10-30',title:'雪莉萬聖派對',stars:['雪莉'],photos:4},
-        {id:'m9',date:'2025-09-01',title:'琥珀秋收會',stars:['琥珀'],photos:2},
-        {id:'m10',date:'2025-08-13',title:'諾亞夏日祭',stars:['諾亞'],photos:5},
-        {id:'m11',date:'2025-07-25',title:'海音仲夏夜',stars:['海音'],photos:4},
-        {id:'m12',date:'2025-07-07',title:'小春七夕生日',stars:['小春'],photos:3}
+        {id:'m1',date:'2026-07-01',title:'七月生日趴踢',stars:['胡子', '披薩', '塵鏡'],photos:5},
+        {id:'m1',date:'2026-06-18',title:'小炮生日趴踢',stars:['小炮'],photos:5},
+        {id:'m2',date:'2026-06-15',title:'酥酥媽媽桑酒吧',stars:['酥酥'],photos:3},
+        {id:'m3',date:'2026-06-11',title:'咪伊生日趴踢',stars:['喵伊'],photos:4}
       ],
       events: [
         {icon:'⚔️',name:'週常討伐',time:'每週三 21:00',place:'集合石',desc:'一起清週常副本'},
@@ -289,6 +309,12 @@ class Component extends DCLogic {
         {icon:'🌱',name:'新人導覽',time:'每月中旬',place:'新手房',desc:'帶新人熟悉環境'}
       ]
     };
+  }
+
+  mogliAvatar(seed) {
+    let h = 0;
+    for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0;
+    return './assets/莫古利表情' + (h % 22 + 1) + '.png';
   }
 
   renderVals() {
@@ -303,8 +329,9 @@ class Component extends DCLogic {
     Object.values(byMonth).forEach(arr => arr.sort((a, b) => a.d - b.d));
 
     const months = [];
-    for (let i = 1; i <= 12; i++) {
-      const people = byMonth[i].map(p => ({ name: p.name, dateLabel: i + '/' + p.d }));
+    for (let offset = 0; offset < 12; offset++) {
+      const i = ((curMonth - 1 + offset) % 12) + 1;
+      const people = byMonth[i].map(p => ({ name: p.name, avatarImg: this.mogliAvatar(p.name) }));
       months.push({
         num: i, label: monthNames[i - 1],
         isCurrent: i === curMonth, notCurrent: i !== curMonth,
@@ -313,7 +340,6 @@ class Component extends DCLogic {
         people
       });
     }
-    const curPeople = (byMonth[curMonth] || []).map(p => ({ name: p.name, dateLabel: curMonth + '/' + p.d }));
 
     const sortedMem = [...D.memories].sort((a, b) => (a.date < b.date ? 1 : -1));
     const perPage = 10;
@@ -357,14 +383,17 @@ class Component extends DCLogic {
       isDetail: inMem && !!detail,
       isEvents: this.state.section === 'events',
       months,
-      curPeople, hasCurPeople: curPeople.length > 0, noCurPeople: curPeople.length === 0,
-      curMonthLabel: monthNames[curMonth - 1],
       pageRows, totalPages, pageNum: page + 1,
       prevPage: () => this.setState(s => ({ memPage: Math.max(0, s.memPage - 1) })),
       nextPage: () => this.setState(s => ({ memPage: Math.min(totalPages - 1, s.memPage + 1) })),
       detailView,
       backToList: () => this.setState({ detailId: null }),
-      events: D.events
+      events: D.events,
+      reps: [
+        { name: '夏芽o', role: '？？？', intro: '立繪與介紹募集中，敬請期待 ♪', img: './assets/夏芽.png', hasImg: true, noImg: true, rotate: '-1.5deg' },
+        { name: '油門', role: '？？？', intro: '立繪與介紹募集中，敬請期待 ♪', img: './assets/油門.jpg', hasImg: true, noImg: true, rotate: '1.4deg' },
+        { name: '？？？', role: '？？？', intro: '立繪與介紹募集中，敬請期待 ♪', img: '', hasImg: false, noImg: true, rotate: '-.7deg' }
+      ]
     };
   }
 }

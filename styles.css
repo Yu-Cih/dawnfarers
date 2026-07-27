@@ -68,6 +68,19 @@
   --sky-border: #C3DCEE;
 }
 
+/* 讓 App 容器撐滿整個視窗，避免下方露出白色區塊
+   （runtime 因帶有 $preview 而略過內建的滿版 CSS，這裡補回；
+    畫布 / 設計工具模式帶 data-dc-canvas，不套用以免干擾） */
+html:not([data-dc-canvas]),
+html:not([data-dc-canvas]) body {
+  height: 100%;
+  margin: 0;
+}
+html:not([data-dc-canvas]) #dc-root,
+html:not([data-dc-canvas]) #dc-root > .sc-host {
+  height: 100%;
+}
+
 /* 首頁公會 logo：手機維持原尺寸，桌機放大 */
 .intro-logo {
   width: 120px;
@@ -77,5 +90,13 @@
 @media (min-width: 768px) {
   .intro-logo {
     width: 180px;
+  }
+}
+
+/* 手機版寬度較窄，公會介紹／全員大合照卡片內的浮動莫古利
+   會蓋住文字或說明文字，故手機版先隱藏這兩隻裝飾用莫古利 */
+@media (max-width: 767px) {
+  .mogli-float {
+    display: none;
   }
 }
